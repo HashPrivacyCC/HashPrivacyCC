@@ -89,4 +89,4 @@ The trust model, risks and open design questions are documented in the [security
 - MIPs: https://github.com/MurkPrivacy/mips
 - XMR swap model: https://github.com/MurkPrivacy/xmr-swap-model
 - Brand kit: https://github.com/MurkPrivacy/brand-kit
-- Latest release: [v0.1.0 draft specification](https://github.com/MurkPrivacy/protocol-spec/releases/tag/v0.1.0) ([changelog](https://github.com/MurkPrivacy/protocol-spec/blob/main/CHANGELOG.md))
+- Latest release: [v0.2.0 draft specification](https://github.com/MurkPrivacy/protocol-spec/releases/tag/v0.2.0) ([changelog](https://github.com/MurkPrivacy/protocol-spec/blob/main/CHANGELOG.md))
