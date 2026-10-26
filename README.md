@@ -8,7 +8,7 @@
 
 The privacy Layer 0.
 
-[Website](https://murkprivacy.xyz) &nbsp;|&nbsp; [X](https://x.com/MurkPrivacy) &nbsp;|&nbsp; [Protocol spec](https://github.com/MurkPrivacy/protocol-spec) &nbsp;|&nbsp; [Brand kit](https://github.com/MurkPrivacy/brand-kit)
+[Website](https://murkprivacy.xyz) &nbsp;|&nbsp; [X](https://x.com/MurkPrivacy) &nbsp;|&nbsp; [Protocol spec](https://github.com/MurkPrivacy/protocol-spec) &nbsp;|&nbsp; [MIPs](https://github.com/MurkPrivacy/mips) &nbsp;|&nbsp; [XMR swap model](https://github.com/MurkPrivacy/xmr-swap-model) &nbsp;|&nbsp; [Brand kit](https://github.com/MurkPrivacy/brand-kit)
 
 </div>
 
@@ -55,6 +55,13 @@ flowchart LR
 - **Builders** who want private apps without inventing cryptography.
 - **Monero holders** who want to reach the Ethereum world without an exchange.
 
+## Repositories
+
+- [protocol-spec](https://github.com/MurkPrivacy/protocol-spec): the written design of Murk Privacy, a draft, with research notes.
+- [mips](https://github.com/MurkPrivacy/mips): Murk Privacy Improvement Proposals, the place where changes to the design are proposed and argued in public.
+- [xmr-swap-model](https://github.com/MurkPrivacy/xmr-swap-model): a research model of the ETH and XMR atomic swap. Not a working swap. Do not use with funds.
+- [brand-kit](https://github.com/MurkPrivacy/brand-kit): logo, colors and typography for referencing Murk Privacy.
+
 ## Security
 
 The trust model, risks and open design questions are documented in the [security and trust spec](https://github.com/MurkPrivacy/protocol-spec/blob/main/docs/09-security-and-trust.md). To report a vulnerability, open a private security advisory on the [protocol-spec](https://github.com/MurkPrivacy/protocol-spec/security/advisories/new) repository.
@@ -64,5 +71,7 @@ The trust model, risks and open design questions are documented in the [security
 - Website: https://murkprivacy.xyz
 - X: https://x.com/MurkPrivacy
 - Protocol spec: https://github.com/MurkPrivacy/protocol-spec
+- MIPs: https://github.com/MurkPrivacy/mips
+- XMR swap model: https://github.com/MurkPrivacy/xmr-swap-model
 - Brand kit: https://github.com/MurkPrivacy/brand-kit
 - Latest release: [v0.1.0 draft specification](https://github.com/MurkPrivacy/protocol-spec/releases/tag/v0.1.0) ([changelog](https://github.com/MurkPrivacy/protocol-spec/blob/main/CHANGELOG.md))
