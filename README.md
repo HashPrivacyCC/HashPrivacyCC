@@ -8,7 +8,7 @@
 
 The privacy Layer 0.
 
-[Website](https://murkprivacy.xyz) &nbsp;|&nbsp; [X](https://x.com/MurkPrivacy) &nbsp;|&nbsp; [Protocol spec](https://github.com/MurkPrivacy/protocol-spec) &nbsp;|&nbsp; [MIPs](https://github.com/MurkPrivacy/mips) &nbsp;|&nbsp; [XMR swap model](https://github.com/MurkPrivacy/xmr-swap-model) &nbsp;|&nbsp; [Brand kit](https://github.com/MurkPrivacy/brand-kit)
+[Website](https://murkprivacy.xyz) &nbsp;|&nbsp; [X](https://x.com/MurkPrivacy) &nbsp;|&nbsp; [Protocol spec](https://github.com/MurkPrivacy/protocol-spec) &nbsp;|&nbsp; [MIPs](https://github.com/MurkPrivacy/mips) &nbsp;|&nbsp; [XMR swap model](https://github.com/MurkPrivacy/xmr-swap-model) &nbsp;|&nbsp; [Shielded pool model](https://github.com/MurkPrivacy/shielded-pool-model) &nbsp;|&nbsp; [Brand kit](https://github.com/MurkPrivacy/brand-kit)
 
 </div>
 
