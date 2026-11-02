@@ -36,6 +36,7 @@ Short versions. Full definitions are in the [glossary](https://github.com/MurkPr
 - **Shielded account.** An account whose balances and history are hidden by default.
 - **View key.** A read-only key that lets a chosen person see a scoped part of your history. It cannot spend.
 - **Connection.** A door between Murk Privacy and Ethereum, Base, Robinhood Chain or Monero.
+- **Association set.** An optional public list of vouched-for deposits. A withdrawal can prove it came from one of them without saying which. Proposed in MIP-6.
 - **MIP.** A Murk Privacy Improvement Proposal, a public design document that proposes one change.
 
 ## Network
