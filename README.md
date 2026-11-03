@@ -93,6 +93,7 @@ The full roadmap is in the [protocol spec](https://github.com/MurkPrivacy/protoc
 - [protocol-spec](https://github.com/MurkPrivacy/protocol-spec): the written design of Murk Privacy, a draft, with research notes.
 - [mips](https://github.com/MurkPrivacy/mips): Murk Privacy Improvement Proposals, the place where changes to the design are proposed and argued in public.
 - [xmr-swap-model](https://github.com/MurkPrivacy/xmr-swap-model): a research model of the ETH and XMR atomic swap. Not a working swap. Do not use with funds.
+- [shielded-pool-model](https://github.com/MurkPrivacy/shielded-pool-model): a research model of a note-based shielded pool with optional association sets. Not a working pool.
 - [brand-kit](https://github.com/MurkPrivacy/brand-kit): logo, colors and typography for referencing Murk Privacy.
 
 ## Take part
