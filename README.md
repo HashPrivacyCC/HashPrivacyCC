@@ -6,7 +6,7 @@
 
 **Go in public. Come out private.**
 
-The privacy Layer 0.
+The privacy layer of Elysium.
 
 [Website](https://murkprivacy.xyz) &nbsp;|&nbsp; [X](https://x.com/MurkPrivacy) &nbsp;|&nbsp; [Protocol spec](https://github.com/MurkPrivacy/protocol-spec) &nbsp;|&nbsp; [MIPs](https://github.com/MurkPrivacy/mips) &nbsp;|&nbsp; [XMR swap model](https://github.com/MurkPrivacy/xmr-swap-model) &nbsp;|&nbsp; [Shielded pool model](https://github.com/MurkPrivacy/shielded-pool-model) &nbsp;|&nbsp; [Brand kit](https://github.com/MurkPrivacy/brand-kit)
 
@@ -16,46 +16,45 @@ The privacy Layer 0.
 
 ## What is Murk Privacy
 
-Murk Privacy is a privacy-first Layer 0 network. It has its own validators, and privacy is built into the base layer, so accounts, payments, swaps, assets and apps are private by default, settle in moments, and connect to Ethereum, Base, Robinhood Chain and Monero. It is the private base layer for onchain finance.
+Murk Privacy is the privacy layer of Elysium, the Kinetiq L2 for the Hyperliquid ecosystem. Elysium settles to HyperEVM and uses HYPE for gas. Murk Privacy is a protocol whose contracts on Elysium verify proofs, so accounts, payments, swaps, assets and apps are private by default, settle in moments, and connect to HyperEVM, Hyperliquid and Monero. It is private onchain finance for the Hyperliquid ecosystem.
 
 ## What lives on Murk Privacy
 
 1. **Private accounts.** Balances and history are hidden by default. One account holds any connected asset.
-2. **Private payments.** Private transfers of ETH and stablecoins, payment links, batch payouts and merchant checkout.
+2. **Private payments.** Private transfers of HYPE and stablecoins, payment links, batch payouts and merchant checkout.
 3. **Private swaps.** A native exchange layer where trades, sizes and wallets are not visible, so no front-running or copy-trading. Includes native atomic swaps with Monero.
 4. **Private assets.** Issue and hold tokenized assets, such as stablecoins and tokenized stocks, with private balances and transfer rules enforced by proofs.
 5. **Private apps.** Deploy contracts whose inputs and state stay hidden. SDK and APIs for wallets, fintechs and apps.
 6. **Proofs, not exposure.** View keys and credentials for audits, compliance checks and taxes. Private, not shady.
-7. **Connected to everything.** Ethereum, Base, Robinhood Chain and Monero connect in and out.
+7. **Connected.** HyperEVM and Hyperliquid connect through private doors, and Monero connects through atomic swaps.
 
 ## Key terms
 
 Short versions. Full definitions are in the [glossary](https://github.com/MurkPrivacy/protocol-spec/blob/main/docs/glossary.md).
 
-- **Layer 0.** A base network that other networks plug into. Murk Privacy is one, with privacy as a base-layer property.
+- **Elysium.** The Kinetiq L2 for the Hyperliquid ecosystem. It is the home of Murk Privacy, settles to HyperEVM and uses HYPE for gas.
 - **Shielded account.** An account whose balances and history are hidden by default.
 - **View key.** A read-only key that lets a chosen person see a scoped part of your history. It cannot spend.
-- **Connection.** A door between Murk Privacy and Ethereum, Base, Robinhood Chain or Monero.
+- **Connection.** A door between Murk Privacy and HyperEVM, Hyperliquid or Monero.
 - **Association set.** An optional public list of vouched-for deposits. A withdrawal can prove it came from one of them without saying which. Proposed in MIP-6.
-- **MIP.** A Murk Privacy Improvement Proposal, a public design document that proposes one change.
+- **MIP.** A Murk Improvement Proposal, a public design document that proposes one change.
 
 ## Network
 
-<p align="center"><img src="assets/layer0.svg" alt="Layered diagram of Murk Privacy: a validator network at the base, a private-by-default layer above it, product pillars on top, and connections to Ethereum, Base, Robinhood Chain and Monero" width="900"></p>
+<p align="center"><img src="assets/hub.svg" alt="Layered diagram of Murk Privacy: Elysium settling to HyperEVM at the base, a private-by-default layer above it, product pillars on top, and connections to HyperEVM, Hyperliquid and Monero" width="900"></p>
 
-- **Its own validators.** An independent validator set secures the network by staking ETH.
-- **Proofs, not trust in contents.** Validators verify zero-knowledge proofs without seeing amounts or parties.
+- **Built on Elysium.** Murk Privacy has no validator set and no layer of its own. Elysium orders and settles updates, and settles to HyperEVM.
+- **Proofs, not trust in contents.** Contracts on Elysium verify zero-knowledge proofs without seeing amounts or parties.
 - **Fast deterministic finality** is the design target.
-- **Fees in ETH.** No token is required to use the network.
-- **Connections.** Ethereum, Base and Robinhood Chain connect through contracts verified by the validator set, plus a liquidity network for fast transfers. Monero connects through trustless atomic swaps.
+- **Fees in HYPE.** The same gas as Elysium. There is no native token and no tokenomics.
+- **Connections.** HyperEVM and Hyperliquid connect through private doors that Elysium settles, plus a liquidity network for fast transfers. Monero connects through trustless atomic swaps.
 
 ```mermaid
 flowchart LR
-    ETH["Ethereum"] <--> HC(("Murk Privacy<br/>Layer 0"))
-    BASE["Base"] <--> HC
-    RH["Robinhood Chain"] <--> HC
-    XMR["Monero"] <--> HC
-    VAL["Validator set<br/>(stakes ETH)"] --- HC
+    EL(("Murk Privacy<br/>on Elysium")) <--> HE["HyperEVM"]
+    EL <--> HL["Hyperliquid"]
+    EL <--> XMR["Monero"]
+    HE --- SET["Elysium settles<br/>to HyperEVM"]
 ```
 
 ## Who it is for
@@ -64,7 +63,7 @@ flowchart LR
 - **Traders** who want to trade without being front-run or copied.
 - **Businesses and fintechs** that pay suppliers and staff, run treasury and accept payments without publishing finances, and can still prove them to auditors.
 - **Builders** who want private apps without inventing cryptography.
-- **Monero holders** who want to reach the Ethereum world without an exchange.
+- **Monero holders** who want to reach the Hyperliquid world without an exchange.
 
 ## Roadmap
 
@@ -73,11 +72,11 @@ Phases are an order of work, not a schedule. No phase has a date.
 | Phase | Focus | State |
 | --- | --- | --- |
 | 0. Spec, website, community | The written design, the public site and an open community | Now |
-| 1. Devnet | Private accounts and payments, validator client | Not started |
-| 2. Public testnet | Private swaps, Base and Ethereum connections, SDK preview | Not started |
-| 3. Audits and validator onboarding | Independent audits, onboarding of the first validator set | Not started |
-| 4. Mainnet | Accounts, payments, swaps, Base and Ethereum | Not started |
-| 5. Later | Robinhood Chain, Monero swaps, private assets and apps | Not started |
+| 1. Private accounts and payments | Shielded accounts and private transfers, live on Elysium | Not started |
+| 2. Private swaps and doors | Private swaps, the HyperEVM and Hyperliquid doors, SDK preview | Not started |
+| 3. Audits | Independent review of the proof system and the contracts | Not started |
+| 4. Mainnet | Accounts, payments, swaps, and the HyperEVM and Hyperliquid doors | Not started |
+| 5. More doors, more assets | Monero swaps, private assets and private apps | Not started |
 
 The full roadmap is in the [protocol spec](https://github.com/MurkPrivacy/protocol-spec/blob/main/docs/13-roadmap.md).
 
@@ -91,8 +90,8 @@ The full roadmap is in the [protocol spec](https://github.com/MurkPrivacy/protoc
 ## Repositories
 
 - [protocol-spec](https://github.com/MurkPrivacy/protocol-spec): the written design of Murk Privacy, a draft, with research notes.
-- [mips](https://github.com/MurkPrivacy/mips): Murk Privacy Improvement Proposals, the place where changes to the design are proposed and argued in public.
-- [xmr-swap-model](https://github.com/MurkPrivacy/xmr-swap-model): a research model of the ETH and XMR atomic swap. Not a working swap. Do not use with funds.
+- [mips](https://github.com/MurkPrivacy/mips): Murk Improvement Proposals, the place where changes to the design are proposed and argued in public.
+- [xmr-swap-model](https://github.com/MurkPrivacy/xmr-swap-model): a research model of the HYPE and XMR atomic swap. Not a working swap. Do not use with funds.
 - [shielded-pool-model](https://github.com/MurkPrivacy/shielded-pool-model): a research model of a note-based shielded pool with optional association sets. Not a working pool.
 - [brand-kit](https://github.com/MurkPrivacy/brand-kit): logo, colors and typography for referencing Murk Privacy.
 
