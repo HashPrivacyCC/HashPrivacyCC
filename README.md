@@ -8,7 +8,7 @@
 
 The privacy layer of Elysium.
 
-[Website](https://murkprivacy.xyz) &nbsp;|&nbsp; [X](https://x.com/MurkPrivacy) &nbsp;|&nbsp; [Protocol spec](https://github.com/MurkPrivacy/protocol-spec) &nbsp;|&nbsp; [MIPs](https://github.com/MurkPrivacy/mips) &nbsp;|&nbsp; [XMR swap model](https://github.com/MurkPrivacy/xmr-swap-model) &nbsp;|&nbsp; [Shielded pool model](https://github.com/MurkPrivacy/shielded-pool-model) &nbsp;|&nbsp; [Brand kit](https://github.com/MurkPrivacy/brand-kit)
+[Website](https://murkprivacy.xyz) &nbsp;|&nbsp; [X](https://x.com/MurkPrivacy) &nbsp;|&nbsp; [Protocol spec](https://github.com/MurkPrivacy/protocol-spec) &nbsp;|&nbsp; [MIPs](https://github.com/MurkPrivacy/mips) &nbsp;|&nbsp; [XMR swap model](https://github.com/MurkPrivacy/xmr-swap-model) &nbsp;|&nbsp; [Shielded pool model](https://github.com/MurkPrivacy/shielded-pool-model) &nbsp;|&nbsp; [Connections model](https://github.com/MurkPrivacy/elysium-connections-model) &nbsp;|&nbsp; [Brand kit](https://github.com/MurkPrivacy/brand-kit)
 
 </div>
 
@@ -93,6 +93,7 @@ The full roadmap is in the [protocol spec](https://github.com/MurkPrivacy/protoc
 - [mips](https://github.com/MurkPrivacy/mips): Murk Improvement Proposals, the place where changes to the design are proposed and argued in public.
 - [xmr-swap-model](https://github.com/MurkPrivacy/xmr-swap-model): a research model of the HYPE and XMR atomic swap. Not a working swap. Do not use with funds.
 - [shielded-pool-model](https://github.com/MurkPrivacy/shielded-pool-model): a research model of a note-based shielded pool with optional association sets. Not a working pool.
+- [elysium-connections-model](https://github.com/MurkPrivacy/elysium-connections-model): a research model of how value moves between Hyperliquid, HyperEVM and Murk Privacy on Elysium. Not a working bridge.
 - [brand-kit](https://github.com/MurkPrivacy/brand-kit): logo, colors and typography for referencing Murk Privacy.
 
 ## Take part
@@ -116,6 +117,7 @@ The trust model, risks and open design questions are documented in the [security
 - MIPs: https://github.com/MurkPrivacy/mips
 - XMR swap model: https://github.com/MurkPrivacy/xmr-swap-model
 - Shielded pool model: https://github.com/MurkPrivacy/shielded-pool-model
+- Connections model: https://github.com/MurkPrivacy/elysium-connections-model
 - Brand kit: https://github.com/MurkPrivacy/brand-kit
 - Glossary: https://github.com/MurkPrivacy/protocol-spec/blob/main/docs/glossary.md
 - FAQ: https://github.com/MurkPrivacy/protocol-spec/blob/main/docs/faq.md
