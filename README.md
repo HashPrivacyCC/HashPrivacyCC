@@ -4,7 +4,7 @@
 
 # Murk Privacy
 
-**Go in public. Come out private.**
+**The surface stays calm. Everything below is yours.**
 
 The privacy layer of Elysium.
 
