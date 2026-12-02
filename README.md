@@ -8,7 +8,7 @@
 
 The privacy layer of Elysium.
 
-[Website](https://murkprivacy.xyz) &nbsp;|&nbsp; [X](https://x.com/MurkPrivacy) &nbsp;|&nbsp; [Protocol spec](https://github.com/MurkPrivacy/protocol-spec) &nbsp;|&nbsp; [MIPs](https://github.com/MurkPrivacy/mips) &nbsp;|&nbsp; [XMR swap model](https://github.com/MurkPrivacy/xmr-swap-model) &nbsp;|&nbsp; [Shielded pool model](https://github.com/MurkPrivacy/shielded-pool-model) &nbsp;|&nbsp; [Connections model](https://github.com/MurkPrivacy/elysium-connections-model) &nbsp;|&nbsp; [Brand kit](https://github.com/MurkPrivacy/brand-kit)
+[Website](https://murkprivacy.xyz) &nbsp;|&nbsp; [X](https://x.com/MurkPrivacyHL) &nbsp;|&nbsp; [Protocol spec](https://github.com/MurkPrivacy/protocol-spec) &nbsp;|&nbsp; [MIPs](https://github.com/MurkPrivacy/mips) &nbsp;|&nbsp; [XMR swap model](https://github.com/MurkPrivacy/xmr-swap-model) &nbsp;|&nbsp; [Shielded pool model](https://github.com/MurkPrivacy/shielded-pool-model) &nbsp;|&nbsp; [Connections model](https://github.com/MurkPrivacy/elysium-connections-model) &nbsp;|&nbsp; [Brand kit](https://github.com/MurkPrivacy/brand-kit)
 
 </div>
 
@@ -112,7 +112,7 @@ The trust model, risks and open design questions are documented in the [security
 ## Links
 
 - Website: https://murkprivacy.xyz
-- X: https://x.com/MurkPrivacy
+- X: https://x.com/MurkPrivacyHL
 - Protocol spec: https://github.com/MurkPrivacy/protocol-spec
 - MIPs: https://github.com/MurkPrivacy/mips
 - XMR swap model: https://github.com/MurkPrivacy/xmr-swap-model
